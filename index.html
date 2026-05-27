@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Sohan Ahmmed - Bio Link</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #000;
+            background-image: 
+                radial-gradient(at 10% 20%, rgba(255, 0, 128, 0.15) 0px, transparent 50%),
+                radial-gradient(at 90% 80%, rgba(0, 128, 255, 0.15) 0px, transparent 50%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #fff;
+        }
+
+        /* Main Card Container */
+        .card {
+            background: rgba(10, 10, 15, 0.85);
+            width: 100%;
+            max-width: 450px;
+            border-radius: 30px;
+            padding: 30px 25px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+        }
+
+        /* Neon Glowing Border Effect */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -2px; bottom: -2px; left: -2px; right: -2px;
+            background: linear-gradient(135deg, #ff007f, #00d2ff);
+            border-radius: 32px;
+            z-index: -1;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.3), 0 0 20px rgba(0, 210, 255, 0.3);
+        }
+
+        /* Profile Picture */
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00d2ff;
+            box-shadow: 0 0 15px #00d2ff;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            color: #ccc;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .welcome-box {
+            border: 1px solid rgba(255, 0, 127, 0.5);
+            background: rgba(255, 0, 127, 0.05);
+            border-radius: 12px;
+            padding: 12px;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(255, 0, 127, 0.1);
+            line-height: 1.4;
+        }
+
+        /* Links Buttons */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .btn i {
+            position: absolute;
+            left: 20px;
+            font-size: 1.3rem;
+        }
+
+        /* Neon Borders for individual buttons */
+        .btn-youtube {
+            border: 1px solid #ff0000;
+            box-shadow: inset 0 0 10px rgba(255, 0, 0, 0.2);
+        }
+        .btn-youtube:hover {
+            background: #ff0000;
+            box-shadow: 0 0 15px #ff0000;
+        }
+
+        .btn-facebook {
+            border: 1px solid #1877f2;
+            box-shadow: inset 0 0 10px rgba(24, 119, 242, 0.2);
+        }
+        .btn-facebook:hover {
+            background: #1877f2;
+            box-shadow: 0 0 15px #1877f2;
+        }
+
+        .btn-tiktok {
+            border: 1px solid #00f2fe;
+            box-shadow: inset 0 0 10px rgba(0, 242, 254, 0.2);
+        }
+        .btn-tiktok:hover {
+            background: #00f2fe;
+            color: #000;
+            box-shadow: 0 0 15px #00f2fe;
+        }
+
+        .btn-instagram {
+            border: 1px solid #e1306c;
+            box-shadow: inset 0 0 10px rgba(225, 48, 108, 0.2);
+        }
+        .btn-instagram:hover {
+            background: linear-gradient(45deg, #f09433, #e1306c, #bc1888);
+            box-shadow: 0 0 15px #e1306c;
+        }
+
+        /* Gaming Box Styling */
+        .gaming-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.02);
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            text-align: left;
+        }
+
+        .game-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .game-box i {
+            font-size: 1.4rem;
+        }
+
+        .game-info span {
+            color: #aaa;
+            display: block;
+        }
+
+        .game-info strong {
+            font-size: 0.85rem;
+            color: #ffca28;
+        }
+
+        .game-info strong.blue-text {
+            color: #00d2ff;
+        }
+
+        /* Footer */
+        .footer {
+            font-size: 0.7rem;
+            color: #666;
+            margin-top: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .footer i {
+            color: #ff007f;
+            margin-top: 5px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- ছবির ডিরেক্ট সোর্স লিংক আপডেট করা হয়েছে -->
+        <img src="https://i.ibb.co.com/TDRY84yf/image.jpg" alt="MD Sohan Ahmmed" class="profile-img">
+        
+        <h1>MD Sohan Ahmmed</h1>
+        <div class="subtitle">Content Creator | Gamer | Anime Lover</div>
+        
+        <div class="welcome-box">
+            Assalamualaikum welcome to My website<br>and follow this channel ❤️
+        </div>
+
+        <!-- সোশ্যাল মিডিয়া লিংক সমূহ -->
+        <div class="links-container">
+            <a href="https://youtube.com/@srsohanahamed?si=5Iw3OKEqxz1_qG6f" target="_blank" class="btn btn-youtube">
+                <i class="fab fa-youtube"></i> YouTube
+            </a>
+            <a href="https://www.facebook.com/mdsohan54728" target="_blank" class="btn btn-facebook">
+                <i class="fab fa-facebook-f"></i> Facebook
+            </a>
+            <a href="https://www.tiktok.com/@xohan_ahmmed?_r=1&_t=ZS-96GwptfVAQe" target="_blank" class="btn btn-tiktok">
+                <i class="fab fa-tiktok"></i> TikTok
+            </a>
+            <a href="https://www.instagram.com/mdsohan54728?igsh=MW94N2xmZ215YnduNw==" target="_blank" class="btn btn-instagram">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+        </div>
+
+        <!-- গেমিং আইডি সেকশন -->
+        <div class="gaming-section">
+            <div class="game-box">
+                <i class="fas fa-gamepad" style="color: #ffca28;"></i>
+                <div class="game-info">
+                    <span>Free Fire UID</span>
+                    <strong>2223940977</strong>
+                </div>
+            </div>
+            <div class="game-box" style="border-left: 1px solid rgba(255,255,255,0.1); padding-left: 10px;">
+                <i class="fas fa-trophy" style="color: #00d2ff;"></i>
+                <div class="game-info">
+                    <span>eFootball ID</span>
+                    <strong class="blue-text">RX_SOHAN_21</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 MD Sohan Ahmmed | All Rights Reserved<br>
+            <i class="fas fa-heart"></i>
+        </div>
+    </div>
+
+</body>
+</html>
